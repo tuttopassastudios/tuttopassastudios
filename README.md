@@ -8,7 +8,7 @@ We're a small studio in Los Angeles that makes records and builds the tools we w
 
 | Project | What it is | Stack |
 |-|-|-|
-| **Ferric** | A keyboard-first DAW that opens and writes Pro Tools sessions and opens Ableton Live sets. Linux and macOS. | Rust |
+| **Passa** | A keyboard-first DAW that opens and writes Pro Tools sessions and opens Ableton Live sets. Linux and macOS. | Rust |
 | **FlowForge** | Stream Deck automation for Pro Tools: one key for the session chores that take twenty clicks. | TypeScript |
 | **Throw Machine** | A reverb plug-in with delay, filters and a reorderable wet-send chain. VST3 / AU. | C++, JUCE |
 | **Groov3r** | An analog-modeled drum sampler and step sequencer. VST3 / AU. | C++, JUCE |
