@@ -27,4 +27,3 @@ Most of these are still private while they're in development.
 
 - Studio: [tuttopassastudios.github.io](https://tuttopassastudios.github.io)
 - Radio: [radio-tutto-passa.vercel.app](https://radio-tutto-passa.vercel.app)
-- Mixing by Tyler Chase: [tylerwchase.com](https://tylerwchase.com)
